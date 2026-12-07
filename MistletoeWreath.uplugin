@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"Version": 0,
+	"Version": 1,
 	"VersionName": "1.0.0",
 	"FriendlyName": "Mistletoe Wreath",
 	"Description": "Adds harvestable mistletoe in deciduous trees during FICSMAS, along with decorative Mistletoe Wreaths and Mistletoe Bouquets.",
@@ -9,7 +9,7 @@
 	"CreatedByURL": "",
 	"DocsURL": "",
 	"MarketplaceURL": "",
-	"SupportURL": "",
+	"SupportURL": "https://buymeacoffee.com/bigos",
 	"CanContainContent": true,
 	"IsBetaVersion": false,
 	"IsExperimentalVersion": false,
@@ -36,6 +36,5 @@
 		}
 	],
 	"SemVersion": "1.0.0",
-	"Version":"1",
 	"GameVersion": ">=520140"
 }
