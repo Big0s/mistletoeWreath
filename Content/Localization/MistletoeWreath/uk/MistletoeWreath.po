@@ -1,0 +1,140 @@
+﻿# MistletoeWreath Ukrainian translation.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: MistletoeWreath\n"
+"POT-Creation-Date: 2026-12-07 00:29\n"
+"PO-Revision-Date: 2026-12-07 00:29\n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. Key:	Foliage_InventoryFull
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(308)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(308)
+msgctxt "MistletoeWreath,Foliage_InventoryFull"
+msgid "Inventory Full"
+msgstr "Інвентар заповнено"
+
+#. Key:	Foliage_PickUpMistletoe
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(311)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(311)
+msgctxt "MistletoeWreath,Foliage_PickUpMistletoe"
+msgid "Pick up Mistletoe"
+msgstr "Зібрати омелу"
+
+#. Key:	MistletoeSprig_Name
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(17)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(17)
+msgctxt "MistletoeWreath,MistletoeSprig_Name"
+msgid "Mistletoe Sprig"
+msgstr "Гілочка омели"
+
+#. Key:	MistletoeSprig_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(18)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(18)
+msgctxt "MistletoeWreath,MistletoeSprig_Desc"
+msgid "Used for crafting FICSMAS decorations.\n\nTechnically a parasitic plant, which FICSIT considers an admirable display of resourcefulness."
+msgstr "Використовується для виготовлення прикрас FICSMAS.\n\nТехнічно це рослина-паразит, що FICSIT вважає гідним подиву проявом винахідливості."
+
+#. Key:	MistletoeSprig_Abbr
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(19)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(19)
+msgctxt "MistletoeWreath,MistletoeSprig_Abbr"
+msgid "Mistletoe"
+msgstr "Омела"
+
+#. Key:	MistletoeWreath_Name
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(21)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(21)
+msgctxt "MistletoeWreath,MistletoeWreath_Name"
+msgid "Mistletoe Wreath"
+msgstr "Вінок з омели"
+
+#. Key:	MistletoeWreath_ItemDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(22)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(22)
+msgctxt "MistletoeWreath,MistletoeWreath_ItemDesc"
+msgid "A festive wreath of mistletoe. Best hung on doors, even if you are the only pioneer on the planet."
+msgstr "Святковий вінок з омели. Найкраще повісити на двері — навіть якщо ви єдиний піонер на планеті."
+
+#. Key:	MistletoeWreath_Abbr
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(23)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(23)
+msgctxt "MistletoeWreath,MistletoeWreath_Abbr"
+msgid "Wreath"
+msgstr "Вінок"
+
+#. Key:	MistletoeBouquet_Name
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(25)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(25)
+msgctxt "MistletoeWreath,MistletoeBouquet_Name"
+msgid "Mistletoe Bouquet"
+msgstr "Букет омели"
+
+#. Key:	MistletoeBouquet_ItemDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(26)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(26)
+msgctxt "MistletoeWreath,MistletoeBouquet_ItemDesc"
+msgid "A festive mistletoe bouquet tied with a FICSMAS Bow. FICSIT reminds pioneers that standing underneath it does not constitute an approved break."
+msgstr "Святковий букет омели, перев'язаний бантом FICSMAS. FICSIT нагадує піонерам, що стояння під ним не вважається затвердженою перервою."
+
+#. Key:	MistletoeBouquet_Abbr
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(27)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(27)
+msgctxt "MistletoeWreath,MistletoeBouquet_Abbr"
+msgid "Bouquet"
+msgstr "Букет"
+
+#. Key:	MistletoeWreath_BuildDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(29)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(29)
+msgctxt "MistletoeWreath,MistletoeWreath_BuildDesc"
+msgid "A decorative mistletoe wreath to bring holiday spirit to your factory. Can be attached to Walls, ceilings, and floors.\n\nBest hung on doors, even if you are the only pioneer on the planet."
+msgstr "Декоративний вінок з омели, щоб додати святкового настрою вашій фабриці. Кріпиться до стін, стель і підлог.\n\nНайкраще повісити на двері — навіть якщо ви єдиний піонер на планеті."
+
+#. Key:	MistletoeBouquet_BuildDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(30)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(30)
+msgctxt "MistletoeWreath,MistletoeBouquet_BuildDesc"
+msgid "A decorative mistletoe bouquet tied with a FICSMAS Bow. Hangs from ceilings, attaches to Walls, or rests on floors.\n\nFICSIT reminds pioneers that standing underneath it does not constitute an approved break."
+msgstr "Декоративний букет омели, перев'язаний бантом FICSMAS. Звисає зі стелі, кріпиться до стін або лежить на підлозі.\n\nFICSIT нагадує піонерам, що стояння під ним не вважається затвердженою перервою."
+
+#. Key:	Schematic_MistletoeWreath_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(32)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(32)
+msgctxt "MistletoeWreath,Schematic_MistletoeWreath_Desc"
+msgid "Unlocks the Mistletoe Wreath recipe and decoration."
+msgstr "Відкриває рецепт і прикрасу «Вінок з омели»."
+
+#. Key:	Schematic_MistletoeBouquet_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(33)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(33)
+msgctxt "MistletoeWreath,Schematic_MistletoeBouquet_Desc"
+msgid "Unlocks the Mistletoe Bouquet recipe and decoration."
+msgstr "Відкриває рецепт і прикрасу «Букет омели»."
+
+#. Key:	Unlock_MistletoeWreath_Title
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(48)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(48)
+msgctxt "MistletoeWreath,Unlock_MistletoeWreath_Title"
+msgid "New Recipe Unlocked: Mistletoe Wreath"
+msgstr "Відкрито новий рецепт: Вінок з омели"
+
+#. Key:	Unlock_Recipe_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(49)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(49)
+msgctxt "MistletoeWreath,Unlock_Recipe_Desc"
+msgid "Available in the Assembler and Build Menu."
+msgstr "Доступно в Асемблері та меню будівництва."
+
+#. Key:	Unlock_MistletoeBouquet_Title
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(56)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(56)
+msgctxt "MistletoeWreath,Unlock_MistletoeBouquet_Title"
+msgid "New Recipe Unlocked: Mistletoe Bouquet"
+msgstr "Відкрито новий рецепт: Букет омели"
+

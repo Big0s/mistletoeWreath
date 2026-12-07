@@ -1,0 +1,140 @@
+﻿# MistletoeWreath Chinese (Simplified) translation.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: MistletoeWreath\n"
+"POT-Creation-Date: 2026-12-07 00:29\n"
+"PO-Revision-Date: 2026-12-07 00:29\n"
+"Language-Team: \n"
+"Language: zh-Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Key:	Foliage_InventoryFull
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(308)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(308)
+msgctxt "MistletoeWreath,Foliage_InventoryFull"
+msgid "Inventory Full"
+msgstr "物品栏已满"
+
+#. Key:	Foliage_PickUpMistletoe
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(311)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Foliage/MWMistletoeFoliage.cpp(311)
+msgctxt "MistletoeWreath,Foliage_PickUpMistletoe"
+msgid "Pick up Mistletoe"
+msgstr "采集槲寄生"
+
+#. Key:	MistletoeSprig_Name
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(17)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(17)
+msgctxt "MistletoeWreath,MistletoeSprig_Name"
+msgid "Mistletoe Sprig"
+msgstr "槲寄生枝条"
+
+#. Key:	MistletoeSprig_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(18)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(18)
+msgctxt "MistletoeWreath,MistletoeSprig_Desc"
+msgid "Used for crafting FICSMAS decorations.\n\nTechnically a parasitic plant, which FICSIT considers an admirable display of resourcefulness."
+msgstr "用于制作FICSMAS装饰品。\n\n严格来说这是一种寄生植物，但FICSIT认为这是值得称赞的足智多谋的表现。"
+
+#. Key:	MistletoeSprig_Abbr
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(19)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(19)
+msgctxt "MistletoeWreath,MistletoeSprig_Abbr"
+msgid "Mistletoe"
+msgstr "槲寄生"
+
+#. Key:	MistletoeWreath_Name
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(21)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(21)
+msgctxt "MistletoeWreath,MistletoeWreath_Name"
+msgid "Mistletoe Wreath"
+msgstr "槲寄生花环"
+
+#. Key:	MistletoeWreath_ItemDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(22)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(22)
+msgctxt "MistletoeWreath,MistletoeWreath_ItemDesc"
+msgid "A festive wreath of mistletoe. Best hung on doors, even if you are the only pioneer on the planet."
+msgstr "节日的槲寄生花环。最适合挂在门上——哪怕你是这颗星球上唯一的开拓者。"
+
+#. Key:	MistletoeWreath_Abbr
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(23)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(23)
+msgctxt "MistletoeWreath,MistletoeWreath_Abbr"
+msgid "Wreath"
+msgstr "花环"
+
+#. Key:	MistletoeBouquet_Name
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(25)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(25)
+msgctxt "MistletoeWreath,MistletoeBouquet_Name"
+msgid "Mistletoe Bouquet"
+msgstr "槲寄生花束"
+
+#. Key:	MistletoeBouquet_ItemDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(26)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(26)
+msgctxt "MistletoeWreath,MistletoeBouquet_ItemDesc"
+msgid "A festive mistletoe bouquet tied with a FICSMAS Bow. FICSIT reminds pioneers that standing underneath it does not constitute an approved break."
+msgstr "用FICSMAS蝴蝶结系住的节日槲寄生花束。FICSIT提醒各位开拓者：站在花束下方并不属于批准的休息时间。"
+
+#. Key:	MistletoeBouquet_Abbr
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(27)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(27)
+msgctxt "MistletoeWreath,MistletoeBouquet_Abbr"
+msgid "Bouquet"
+msgstr "花束"
+
+#. Key:	MistletoeWreath_BuildDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(29)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(29)
+msgctxt "MistletoeWreath,MistletoeWreath_BuildDesc"
+msgid "A decorative mistletoe wreath to bring holiday spirit to your factory. Can be attached to Walls, ceilings, and floors.\n\nBest hung on doors, even if you are the only pioneer on the planet."
+msgstr "为你的工厂增添节日气氛的装饰性槲寄生花环。可安装于墙面、天花板和地面。\n\n最适合挂在门上——哪怕你是这颗星球上唯一的开拓者。"
+
+#. Key:	MistletoeBouquet_BuildDesc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(30)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(30)
+msgctxt "MistletoeWreath,MistletoeBouquet_BuildDesc"
+msgid "A decorative mistletoe bouquet tied with a FICSMAS Bow. Hangs from ceilings, attaches to Walls, or rests on floors.\n\nFICSIT reminds pioneers that standing underneath it does not constitute an approved break."
+msgstr "用FICSMAS蝴蝶结系住的装饰性槲寄生花束。可悬挂于天花板、固定在墙面上或平放于地面。\n\nFICSIT提醒各位开拓者：站在花束下方并不属于批准的休息时间。"
+
+#. Key:	Schematic_MistletoeWreath_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(32)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(32)
+msgctxt "MistletoeWreath,Schematic_MistletoeWreath_Desc"
+msgid "Unlocks the Mistletoe Wreath recipe and decoration."
+msgstr "解锁槲寄生花环配方与装饰品。"
+
+#. Key:	Schematic_MistletoeBouquet_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(33)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/MWStrings.cpp(33)
+msgctxt "MistletoeWreath,Schematic_MistletoeBouquet_Desc"
+msgid "Unlocks the Mistletoe Bouquet recipe and decoration."
+msgstr "解锁槲寄生花束配方与装饰品。"
+
+#. Key:	Unlock_MistletoeWreath_Title
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(48)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(48)
+msgctxt "MistletoeWreath,Unlock_MistletoeWreath_Title"
+msgid "New Recipe Unlocked: Mistletoe Wreath"
+msgstr "已解锁新配方：槲寄生花环"
+
+#. Key:	Unlock_Recipe_Desc
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(49)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(49)
+msgctxt "MistletoeWreath,Unlock_Recipe_Desc"
+msgid "Available in the Assembler and Build Menu."
+msgstr "可在装配机与建造菜单中使用。"
+
+#. Key:	Unlock_MistletoeBouquet_Title
+#. SourceLocation:	Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(56)
+#: Mods/MistletoeWreath/Source/MistletoeWreath/Private/Subsystems/MWUnlockSubsystem.cpp(56)
+msgctxt "MistletoeWreath,Unlock_MistletoeBouquet_Title"
+msgid "New Recipe Unlocked: Mistletoe Bouquet"
+msgstr "已解锁新配方：槲寄生花束"
+

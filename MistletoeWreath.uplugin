@@ -1,0 +1,41 @@
+{
+	"FileVersion": 3,
+	"Version": 0,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Mistletoe Wreath",
+	"Description": "Adds harvestable mistletoe in deciduous trees during FICSMAS, along with decorative Mistletoe Wreaths and Mistletoe Bouquets.",
+	"Category": "Modding",
+	"CreatedBy": "BigOs",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "MistletoeWreath",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	],
+	"LocalizationTargets": [
+		{
+			"Name": "MistletoeWreath",
+			"LoadingPolicy": "Always",
+			"ConfigGenerationPolicy": "Never"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "SML",
+			"Enabled": true,
+			"SemVersion": "^3.12.1"
+		}
+	],
+	"SemVersion": "1.0.0",
+	"Version":"1",
+	"GameVersion": ">=520140"
+}
